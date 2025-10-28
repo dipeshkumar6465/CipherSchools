@@ -1,0 +1,26 @@
+:root{
+  --bg: #0f1720;
+  --panel: #0b1220;
+  --text: #e6eef8;
+  --muted: #9fb0c8;
+}
+body{ margin:0; font-family: Inter, system-ui, sans-serif; background:var(--bg); color:var(--text); }
+.app-root{ display:flex; flex-direction:column; height:100vh }
+.topbar{ height:48px; display:flex; align-items:center; justify-content:space-between; padding:0 12px; background:#071024 }
+.workspace{ display:flex; flex:1; gap:8px; padding:8px }
+.file-explorer{ width:220px; background:#071225; padding:8px; border-radius:6px }
+.file-explorer ul{ list-style:none; padding:0; margin:8px 0 }
+.file-explorer li{ display:flex; align-items:center; justify-content:space-between; padding:4px 0 }
+.file-btn{ background:none; border:none; color:var(--text); text-align:left }
+.editor-wrap{ flex:1; background:#051021; border-radius:6px; padding:8px; display:flex; flex-direction:column }
+.editor-pane{ flex:1; height:100%; }
+.preview-pane{ width:420px; border-left:1px solid rgba(255,255,255,0.04); }
+.topbar .brand{ font-weight:700 }
+.topbar .actions button{ margin-right:8px }
+
+/* Modal styles */
+.modal-overlay{ position:fixed; inset:0; background:rgba(0,0,0,0.5); display:flex; align-items:center; justify-content:center; z-index:1000 }
+.modal{ background:#0b1220; color:var(--text); padding:16px; border-radius:8px; width:480px; box-shadow:0 8px 30px rgba(0,0,0,0.6) }
+.modal-header{ display:flex; justify-content:space-between; align-items:center }
+.modal-body{ margin-top:12px }
+.modal-close{ background:none; border:none; font-size:20px; color:var(--muted) }
